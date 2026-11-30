@@ -1,0 +1,47 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      PORT: 3001
+      HOST: 0.0.0.0
+      WEB_ORIGIN: http://localhost:5173
+      CATALOG_SOURCE: ${CATALOG_SOURCE:-live}
+      CATALOG_TTL_MS: ${CATALOG_TTL_MS:-300000}
+      FEATURED_PRODUCT_IDS: ${FEATURED_PRODUCT_IDS:-}
+      SMTP_HOST: mailpit
+      SMTP_PORT: 1025
+      SMTP_SECURE: 'false'
+      SALES_EMAIL: ${SALES_EMAIL:-sales@example.test}
+      FROM_EMAIL: ${FROM_EMAIL:-catalogue@example.test}
+    ports:
+      - '127.0.0.1:3001:3001'
+    depends_on:
+      - mailpit
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3001/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    init: true
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    ports:
+      - '127.0.0.1:5173:80'
+    depends_on:
+      api:
+        condition: service_healthy
+  mailpit:
+    image: axllent/mailpit:v1
+    ports:
+      - '127.0.0.1:1025:1025'
+      - '127.0.0.1:8025:8025'
