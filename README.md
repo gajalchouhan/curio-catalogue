@@ -118,7 +118,7 @@ Compose intentionally uses Mailpit and development addresses. Configure a real S
 
 See [DECISIONS.md](DECISIONS.md) for assumptions, deployment considerations and limits, [AI_USAGE.md](AI_USAGE.md) for the AI audit trail, and [WORK_LOG.md](WORK_LOG.md) for measured implementation time. [CLAUDE.md](CLAUDE.md) contains repository guidance; Claude was not used for this implementation.
 
-A GitHub remote is required to publish a feature-branch PR into `main`. No remote was supplied. Do not claim the challenge's PR requirement is complete until a PR exists and is left open.
+Source repository: [gajalchouhan/curio-catalogue](https://github.com/gajalchouhan/curio-catalogue). The implementation is on `codex/curio-catalogue`, with [PR #1](https://github.com/gajalchouhan/curio-catalogue/pull/1) into `main` intentionally left open for challenge review.
 
 ## Data attribution
 

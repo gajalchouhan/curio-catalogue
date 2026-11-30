@@ -29,4 +29,4 @@ Context7 queries checked Fastify app/testing patterns and Vite configuration/run
 
 ## Responsibility and review
 
-Codex authored the implementation, tests, styling and documentation. Tests and tools provided feedback; their coverage and limits are recorded in WORK_LOG.md. No claim is made that Gajal has reviewed every line or completed the interview preparation. That human review remains necessary before presenting this as owned work. The GitHub PR requirement is also incomplete until a remote and open PR exist.
+Codex authored the implementation, tests, styling and documentation. Tests and tools provided feedback; their coverage and limits are recorded in WORK_LOG.md. No claim is made that Gajal has reviewed every line or completed the interview preparation. That human review remains necessary before presenting this as owned work. On a subsequent request, Codex pushed the local branches to the user-provided GitHub repository after the user completed browser authentication, then opened [PR #1](https://github.com/gajalchouhan/curio-catalogue/pull/1) into `main` and left it open.

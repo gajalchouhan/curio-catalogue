@@ -32,5 +32,5 @@
 
 - Local feature branch: `codex/curio-catalogue`, based on an initial `main` commit.
 - Source, tests, Docker configuration, README, DECISIONS.md, AI_USAGE.md, CLAUDE.md and this work log are included.
-- No GitHub remote was provided. Publishing the repository and opening a PR into `main` remain outstanding; no PR creation is claimed.
+- The initial implementation was local. On a subsequent publication request, the user provided `gajalchouhan/curio-catalogue` and completed GitHub authentication. Both `main` and `codex/curio-catalogue` were pushed, and [PR #1](https://github.com/gajalchouhan/curio-catalogue/pull/1) was opened into `main` and left open. The first feature-branch CI run passed.
 - Gajal's own code review and interview preparation remain outstanding; no human review is claimed.
